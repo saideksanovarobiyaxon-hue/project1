@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soliha ayollar do'koni — abaya, ro'mol, bosh kiyim, oyoq kiyim</title>
+<meta name="description" content="Soliha ayollar do'koni: abaya ko'ylaklar, ro'mollar, bosh kiyim, oyoq kiyim va qishki kiyimlar. Yetkazib berish xizmati mavjud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="topbar"><div class="marquee"><span>🚚 500 000 so'mdan yuqori buyurtmalarga yetkazib berish BEPUL</span><span>✨ Yangi kolleksiya: qishki abayalar</span><span>🎁 Birinchi buyurtmaga sovg'a</span><span>🚚 500 000 so'mdan yuqori buyurtmalarga yetkazib berish BEPUL</span><span>✨ Yangi kolleksiya: qishki abayalar</span><span>🎁 Birinchi buyurtmaga sovg'a</span></div></div>
+
+<header class="header" id="header">
+  <a href="#" class="logo"><span class="logo-mark">S</span><span>Soliha<small>ayollar do'koni</small></span></a>
+  <div class="search"><span class="s-ico">🔍</span><input id="search" type="search" placeholder="Mahsulot nomini yozing: abaya, ro'mol..." autocomplete="off"><button id="clearSearch" aria-label="Tozalash">✕</button></div>
+  <button class="cart-btn" id="openCart" aria-label="Savat">🛒<span>Savat</span><b id="cartCount">0</b></button>
+</header>
+
+<section class="hero">
+  <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+  <div class="hero-text">
+    <p class="chip-hero">Soliha ayollar do'koni</p>
+    <h1>Iffat va go'zallik <span class="grad">bir joyda</span></h1>
+    <p>Abaya, ro'mol, bosh kiyim, oyoq kiyim va qishki kiyimlar. 100 dan ortiq mahsulot, qulay narxlar, uyingizgacha yetkazib beramiz.</p>
+    <div class="hero-btns"><a href="#catalog" class="btn big">Xarid qilish</a><a href="#delivery" class="btn big ghost">Yetkazib berish</a></div>
+    <div class="stats"><div><b data-n="120">0</b><span>mahsulot</span></div><div><b data-n="5">0</b><span>toifa</span></div><div><b data-n="3500">0</b><span>mijoz</span></div></div>
+  </div>
+  <div class="hero-art"><figure class="arch a1"><img data-c="abaya" alt="Abaya"></figure><figure class="arch a2"><img data-c="romol" alt="Ro'mol"></figure><figure class="arch a3"><img data-c="qish" alt="Qishki kiyim"></figure><span class="tag t1">✨ Yangi kolleksiya</span><span class="tag t2">−40% gacha</span></div>
+</section>
+
+<section class="cats" id="cats"></section>
+
+<main class="wrap" id="catalog">
+  <div class="bar"><h2 id="title">Barcha mahsulotlar</h2><div class="bar-r"><span id="found"></span>
+    <select id="sort"><option value="def">Tartib: odatiy</option><option value="cheap">Avval arzon</option><option value="exp">Avval qimmat</option><option value="disc">Katta chegirma</option></select></div></div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" hidden><div>🔎</div><h3>Hech narsa topilmadi</h3><p>Boshqa nom bilan qidirib ko'ring yoki toifani o'zgartiring.</p><button class="btn" id="resetAll">Barchasini ko'rsatish</button></div>
+</main>
+
+<section class="shop wrap" id="shop">
+  <h2>Do'konimiz bilan tanishing</h2>
+  <p class="sub">Toshkentda bizning do'konimizga kelib, kiyimlarni o'z ko'zingiz bilan ko'rib, kiyib ko'ring.</p>
+  <div class="shop-grid">
+    <figure class="tilt"><img id="shopOut" data-ph="🏬|Do'kon binosi|images/shop-tashqi.jpg" src="images/shop-tashqi.jpg" alt="Soliha do'koni binosi"><figcaption>Do'kon binosi</figcaption></figure>
+    <figure class="tilt"><img id="shopIn" data-ph="🛍️|Do'kon ichki qismi|images/shop-ichki.jpg" src="images/shop-ichki.jpg" alt="Do'kon ichki qismi, tovarlar terilgan"><figcaption>Ichki qism: tovarlar terilgan</figcaption></figure>
+  </div>
+</section>
+
+<section class="delivery wrap" id="delivery">
+  <h2>Yetkazib berish xizmati</h2>
+  <div class="d-grid">
+    <div class="d-card"><span>🚚</span><h3>Uygacha yetkazamiz</h3><p>Toshkent bo'ylab 1–2 kun, viloyatlarga 2–4 kun ichida.</p></div>
+    <div class="d-card"><span>🎁</span><h3>Bepul yetkazish</h3><p>500 000 so'mdan yuqori buyurtmalarda yetkazish bepul.</p></div>
+    <div class="d-card"><span>💵</span><h3>Qabul qilganda to'lang</h3><p>Naqd pul yoki karta orqali kuryerga to'lashingiz mumkin.</p></div>
+    <div class="d-card"><span>↩️</span><h3>Almashtirib olish</h3><p>O'lcham mos kelmasa, 3 kun ichida almashtirib beramiz.</p></div>
+  </div>
+</section>
+
+<footer class="footer"><div class="wrap f-in"><div><b class="f-logo">Soliha</b><p>Ayollar uchun iffatli va zamonaviy kiyimlar.</p></div><div><p>📞 <a href="#" id="phoneLink"></a></p><p>📍 <span id="addr"></span></p><p>✈️ Telegram: <a href="#" id="tgLink"></a></p></div></div><p class="copy">© 2026 Soliha ayollar do'koni</p></footer>
+
+<!-- Savat -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-hidden="true">
+  <div class="d-head"><h3>🛒 Savatcha</h3><button id="closeCart" aria-label="Yopish">✕</button></div>
+  <div class="d-body" id="cartBody"></div>
+  <div class="d-foot" id="cartFoot">
+    <div class="sum"><span>Mahsulotlar</span><b id="sSub">0</b></div>
+    <div class="sum"><span>Yetkazib berish</span><b id="sShip">0</b></div>
+    <div class="sum total"><span>Jami</span><b id="sTotal">0</b></div>
+    <button class="btn big full" id="checkout">Buyurtma berish</button>
+  </div>
+</aside>
+
+<div class="modal" id="modal"><form class="m-box" id="orderForm">
+  <h3>Buyurtmani rasmiylashtirish</h3>
+  <input name="name" placeholder="Ismingiz" required>
+  <input name="phone" type="tel" placeholder="Telefon: +998 90 123 45 67" required>
+  <input name="address" placeholder="Manzil (shahar, ko'cha, uy)" required>
+  <div class="m-btns"><button type="button" class="btn ghost" id="cancelOrder">Bekor qilish</button><button class="btn">Yuborish</button></div>
+</form></div>
+<div class="modal" id="qv"><div class="qv-box"><button class="qv-x" id="qvClose" aria-label="Yopish">✕</button><div class="qv-img"></div><div class="qv-info"></div></div></div>
+<div class="toast" id="toast"></div>
+<button class="up" id="up" aria-label="Yuqoriga">↑</button>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/photos.js"></script>
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

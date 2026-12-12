@@ -1,0 +1,8 @@
+RASMLAR QOIDASI
+1) Mahsulot rasmlari: images/products/ papkasiga <id>.jpg nomi bilan joylang.
+   Masalan: abaya-01.jpg, romol-05.jpg, oyoq-12.jpg, qish-03.jpg, bosh-24.jpg
+   (id ro'yxati: sayt ochilganda rasm o'rnida chiqadigan yozuvda ko'rinadi)
+   Tavsiya: 800x1000 px, 4:5 nisbat.
+2) Do'kon rasmlari: images/shop-tashqi.jpg (bino) va images/shop-ichki.jpg (ichki qism).
+3) Rasm qo'yilmagan joyda vaqtinchalik rangli rasm ko'rinadi.
+Telefon, manzil, Telegram: js/config.js
